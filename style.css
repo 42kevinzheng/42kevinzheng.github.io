@@ -236,79 +236,93 @@ hr.socket{
 }
 
 
-/* Timeline container (single vertical line) */
-.timeline {
-  display: flex;
-  flex-direction: column;
-  align-items: center; /* center all boxes horizontally */
-  gap: 2rem; /* space between boxes */
-  margin: 2rem 0;
+
+#experience .heading {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
 }
 
-/* Each experience box */
-.experience-box {
-  width: 60%; /* box width */
-  padding: 1.5rem;
-  border-radius: 10px;
-  background-color: #f8f9fa;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+#experience .heading-underline {
+    width: 5rem;
+    height: 0.25rem;
+    background-color: #0755ff;
+    margin: 0.5rem auto 2.5rem auto;
+    border-radius: 2px;
 }
 
-/* Header inside box: image, title, company in one row */
-.experience-box-header {
-  display: flex;
-  align-items: center;
-  justify-content: center; /* center everything horizontally */
-  gap: 1rem; /* spacing between image and text */
+.experience-container {
+    display: flex;
+    flex-direction: column; /* stack vertically */
+    align-items: center;    /* center horizontally */
+    gap: 2rem;
 }
+
 #experience {
-    padding-top: 4rem; /* adjust value as needed */
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    background-color: #ffffff; /* section background now white */
 }
 
-.experience-logo {
-  width: 60px;
-  height: 60px;
-  object-fit: contain;
-}
-
-.experience-info {
-  text-align: left;
-}
-
-.job-title {
-  font-size: 1.2rem;
-  font-weight: 700;
-  margin: 0;
-}
-
-.company-name {
-  font-size: 1rem;
-  font-weight: 500;
-  color: #555;
-  margin: 0;
-}
-
-.experience-details {
-  margin-top: 1rem;
-  padding-left: 1rem;
-}
-
-.experience-details li {
-  margin-bottom: 0.5rem;
-}
-
-/* Responsive: smaller screens */
-@media (max-width: 767px) {
-  .experience-box {
-    width: 90%;
-  }
-  .experience-box-header {
+.spinner {
+    display: flex;
     flex-direction: column;
+    align-items: center;
+    border: 1px solid #e0e0e0; /* subtle border */
+    border-radius: 10px;
+    padding: 1.5rem;
+    background-color: #f8f9fa; /* box background now light gray */
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05); /* soft shadow for depth */
+}
+
+
+.spinner .row-inline {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    margin-bottom: 1rem;
+    flex-wrap: wrap; /* Safari fix */
+}
+
+.spinner img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.spinner h3 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.2rem;
     text-align: center;
-  }
-  .experience-info {
+}
+
+.spinner h4 {
+    margin: 0;
+    font-weight: 500;
+    font-size: 1rem;
+    color: #666;
     text-align: center;
-  }
+}
+
+.spinner h6 {
+    margin: 0.5rem 0 1rem 0;
+    font-weight: 400;
+    color: #555;
+    text-align: center;
+}
+
+.spinner ul {
+    list-style-type: disc;
+    padding-left: 1.2rem;
+    text-align: left;
 }
 
 
