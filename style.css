@@ -189,6 +189,129 @@ hr.socket{
 }
 
 
+/* ----- Unified Section Styling (with balanced spacing) ----- */
+.section {
+  padding: 60px 0;   /* reduced from 80px */
+  position: relative;
+}
+
+.section + .section {
+  margin-top: 0;     /* remove extra spacing when sections stack */
+}
+
+.section-light {
+  background-color: #ffffff;
+  color: #333;
+}
+
+.section-dark {
+  background-color: #f4f6f9; /* soft light gray */
+  color: #333;
+}
+
+.section-accent {
+  background: linear-gradient(135deg, #007bff, #6610f2);
+  color: #fff;
+}
+
+.section h3.heading {
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 1.9rem;
+}
+
+.section .heading-underline {
+  width: 60px;
+  height: 4px;
+  background-color: #0755ff;
+  margin: 0 auto 40px auto;
+  border-radius: 2px;
+}
+
+.section p {
+  max-width: 750px;
+  margin: 0 auto 20px auto;
+  line-height: 1.7;
+}
+
+
+/* Timeline container (single vertical line) */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center all boxes horizontally */
+  gap: 2rem; /* space between boxes */
+  margin: 2rem 0;
+}
+
+/* Each experience box */
+.experience-box {
+  width: 60%; /* box width */
+  padding: 1.5rem;
+  border-radius: 10px;
+  background-color: #f8f9fa;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Header inside box: image, title, company in one row */
+.experience-box-header {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* center everything horizontally */
+  gap: 1rem; /* spacing between image and text */
+}
+#experience {
+    padding-top: 4rem; /* adjust value as needed */
+}
+
+.experience-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.experience-info {
+  text-align: left;
+}
+
+.job-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.company-name {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #555;
+  margin: 0;
+}
+
+.experience-details {
+  margin-top: 1rem;
+  padding-left: 1rem;
+}
+
+.experience-details li {
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive: smaller screens */
+@media (max-width: 767px) {
+  .experience-box {
+    width: 90%;
+  }
+  .experience-box-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .experience-info {
+    text-align: center;
+  }
+}
+
+
 
 /*----Media Queries---*/
 @media (max-width: 767px) {
