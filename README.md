@@ -1,7 +1,5 @@
 # Kevin Zheng’s portfolio
 
-[GitHub Pages](https://42kevinzheng.github.io/)
-
 Open `index.html` in a browser or use Live Server in VS Code. No build or install step is required. For the original typography, icons, and Hugging Face logo, keep an internet connection.
 
 ## Updating the GitHub Pages copy
