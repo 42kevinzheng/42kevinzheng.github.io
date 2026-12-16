@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Kevin Zheng | Software Engineering &amp; Data Science</title>
+    <meta name="description" content="Kevin Zheng’s portfolio of software engineering work at SupplyBistro, IPMD, and HCLTech and data science projects at the University of Pennsylvania.">
+	<link rel="stylesheet" href="bootstrap-4.1.3-dist/css/bootstrap.min.css">
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+	<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profile-sections.css">
+    <noscript><style>.each-project {display:block} #button-section {display:none}</style></noscript>
+<style>
+  .cert-img {
+    width: 150%;
+    height: 250px;
+    object-fit: contain;
+  }
+
+  /* Keep all ten original links in view before Bootstrap collapses the menu. */
+  @media (min-width: 1200px) and (max-width: 1339px) {
+    .navbar-nav li { padding-right: .2rem; }
+    .navbar-expand-xl .navbar-nav .nav-link { padding-inline: .2rem; }
+  }
+  @media (max-width: 1199.98px) {
+    .navbar-collapse {
+      max-height: calc(100vh - 4rem);
+      max-height: calc(100dvh - 4rem);
+      overflow-y: auto;
+    }
+  }
+  @media (max-width: 350px) {
+    .navbar-brand { font-size: 1rem; margin-right: .4rem; }
+  }
+  /* On short screens, keep the existing caption between the menu and About Me. */
+  @media (max-height: 540px) {
+    .caption { top: calc(50% + 1.9rem); transform: translateY(-50%); }
+    .caption h1 { font-size: min(2.3rem, 8.5vh); letter-spacing: .15rem; padding-bottom: .4rem; }
+    .caption h3 { font-size: 1.2rem; padding-bottom: .5rem; }
+    .caption .btn-lg { font-size: 1rem; padding: .5rem 1rem; }
+  }
+</style>
+    <script src="js/employers.js" defer></script>
+</head>
+
+<body data-spy="scroll" data-target="#navbarResponsive" data-offset="65">
+	<!-- Script Source Files -->
+<script src="js/jquery-3.3.1.min.js"></script>
+<script src="bootstrap-4.1.3-dist/js/bootstrap.min.js"></script>
+<script src="https://use.fontawesome.com/releases/v5.5.0/js/all.js"></script>
+<!-- End of Script Source Files -->
+
+<!-- Start Home Section -->
+<div id="home">
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-xl navbar-dark bg-dark fixed-top">
+    <a class="navbar-brand" href="#home">Kevin Zheng (郑凯文)</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Skills_and_Interest">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#course">Course</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Certifications">Certifications</a></li>
+            <li class="nav-item"><a class="nav-link" href="#ai">AI News</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+<!-- End Navigation -->
+
+<!-- Start Landing Page Section -->
+<div class="landing">
+	<div class="home-wrap">
+		<div class="home-inner" >
+		</div>
+	</div>
+</div>
+
+<div class="caption text-center">
+	<h1>Hello! Welcome To My Website</h1>
+	<h3>By Kevin Zheng (郑凯文)</h3>
+	<a class="btn btn-outline-light btn-lg text-capitalize" href="#about" id="get-started">Get Started</a>
+</div>
+<!-- End Landing Page Section -->
+</div>
+<!-- End Home Section -->
+
+<!-- Start About Me Section -->
+<div id="about" class="profile-block paper">
+  <div class="text-center">
+    <h2 class="heading">About Me</h2>
+    <div class="heading-underline"></div>
+
+    <div class="row justify-content-center">
+      <div class="col-md-5">
+        <p>
+          👋 Hi! I’m <strong>Kevin Zheng</strong>, a software engineer pursuing a
+          <span class="text-primary">master’s degree in Data Science</span> at the <em>University of Pennsylvania</em>.
+        </p>
+        <p>
+          At <strong>SupplyBistro</strong>, I work on what happens after checkout.
+          I use Django and PostgreSQL to track orders and make sure each Stripe payment
+          matches the right order.
+        </p>
+        <p>
+          At Penn, I worked on <strong>Indexly</strong>, a search engine. I built its Java API
+          and web interface. When several people submit the same query at once,
+          the service ranks the results just once for all of them.
+        </p>
+        <p>I’m also interested in finance, math, and how AI is changing the way we work.</p>
+        <p><strong>Outside of work and school</strong></p>
+        <ul class="list-unstyled">
+          <li>📚 Reading about history, technology, and philosophy</li>
+          <li>🌍 Traveling and learning new languages</li>
+          <li>🐾 Supporting animal adoption and local shelters</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- End About Me Section -->
+
+<!-- Start Experience Section -->
+<div id="experience" class="profile-block linen career" role="region" aria-labelledby="work-heading">
+  <div class="career-inner">
+    <h2 class="heading" id="work-heading">Work Experience</h2>
+    <div class="heading-underline"></div>
+    <div class="jobs">
+      <div class="employers" hidden>
+        <button type="button" aria-controls="supplybistro-role">SupplyBistro</button>
+        <button type="button" aria-controls="ipmd-role">IPMD, Inc.</button>
+        <button type="button" aria-controls="hcltech-role">HCLTech</button>
+        <button type="button" aria-controls="usc-role">University of South Carolina</button>
+        <button type="button" aria-controls="gstc-role">Grand Strand Technology Council</button>
+      </div>
+      <div class="job-panels">
+        <article id="supplybistro-role">
+          <h3><span>SupplyBistro · </span>Full-Stack Developer Intern</h3>
+          <p class="job-dates">Aug 2026 – Present</p>
+          <ul>
+            <li>Fixed how Stripe card and ACH payments were recorded so online orders no longer appeared as cash sales. Verified the fix with <strong>82 regression tests</strong>.</li>
+            <li>Redesigned Django models and PostgreSQL migrations for carts and orders. Wrote <strong>36 automated tests</strong> for permissions, data isolation between companies, and order workflows.</li>
+            <li>Added checks for duplicate Stripe events and linked payment processing errors to the original purchase attempt so the team could trace failed checkouts.</li>
+            <li>Fixed GitHub Actions and pre-commit failures and updated a dependency to resolve three high-severity vulnerabilities flagged by Trivy.</li>
+          </ul>
+          <p class="tech">Python <b>·</b> Django <b>·</b> PostgreSQL <b>·</b> Stripe <b>·</b> GitHub Actions</p>
+        </article>
+        <article id="ipmd-role">
+          <h3><span>IPMD, Inc. · </span>Software Engineer &amp; AI Intern</h3>
+          <p class="job-dates">Jul 2026 – Nov 2026</p>
+          <ul>
+            <li>Led the Naru M web team through a migration to React and Vite. Worked with other engineers to build interactive 3D features in Three.js.</li>
+            <li>Verified the platform with <strong>52 automated tests</strong> as the team moved to the new frontend.</li>
+            <li>Reworked Python services to use PostgreSQL and Redis, consolidated duplicate code, and moved configuration into environment variables.</li>
+            <li>Resolved production database and configuration issues in the containerized backend.</li>
+          </ul>
+          <p class="tech">React <b>·</b> Vite <b>·</b> Three.js <b>·</b> Python <b>·</b> PostgreSQL <b>·</b> Redis</p>
+        </article>
+        <article id="hcltech-role">
+          <h3><span>HCLTech · </span>Software Developer &amp; Trainer</h3>
+          <p class="job-dates">Aug 2021 – Jun 2025</p>
+          <ul>
+            <li>Built an SAP application that matched out-of-stock materials with substitutes based on their characteristics. The order fulfillment rate rose by <strong>30%</strong>.</li>
+            <li>Automated sales order blocking to cut processing time by <strong>25%</strong>. Built an Excel import tool that reduced manual data entry time by <strong>50%</strong>.</li>
+            <li>Developed reusable ABAP classes, reports, forms, and database tables for SAP S/4HANA. Worked with business teams and QA to translate requirements into tested changes.</li>
+            <li>Trained <strong>more than 200 users across three countries</strong> and mentored new developers on SAP workflows and coding standards.</li>
+          </ul>
+          <p class="tech">SAP S/4HANA <b>·</b> ABAP <b>·</b> Smart Forms <b>·</b> Excel</p>
+        </article>
+        <article id="usc-role">
+          <h3><span>University of South Carolina · </span>Undergraduate Research Assistant</h3>
+          <p class="job-dates">Feb 2020 – Aug 2020</p>
+          <ul>
+            <li>Built React, Node.js, and MongoDB applications for the Research Computing Group to help researchers process, analyze, and visualize data.</li>
+            <li>Translated interface designs and researcher feedback into changes to the visualization tools.</li>
+            <li>Documented how the applications used research data, including sources, system requirements, and dependencies.</li>
+          </ul>
+          <p class="tech">React <b>·</b> Node.js <b>·</b> MongoDB</p>
+        </article>
+        <article id="gstc-role">
+          <h3><span>Grand Strand Technology Council · </span>Workshop Tutor (Internship)</h3>
+          <p class="job-dates">Jan 2017 – Jun 2017</p>
+          <ul>
+            <li>Co-led Java and JavaScript workshops for an average of <strong>19 students per session</strong>.</li>
+            <li>Guided students through building their own applications with JavaScript, HTML, and CSS.</li>
+            <li>Used each student’s project to teach problem-solving and algorithm design.</li>
+          </ul>
+          <p class="tech">Java <b>·</b> JavaScript <b>·</b> HTML <b>·</b> CSS</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Experience Section -->
+
+<!-- Start Portfolio Section -->
+<div id="portfolio" class="profile-block paper">
+
+		<div class="narrow text-center" >
+			<div class="col-12">
+				<h2 class="heading">Portfolio</h2>
+				<div class="heading-underline"></div>
+			</div>
+
+				<div class="row" id="button-section" role="group" aria-label="Filter projects by topic">
+					<button class="filter-button active" aria-pressed="true" data-filter="all">All</button>
+					<button class="filter-button" aria-pressed="false" data-filter="java">Java</button>
+					<button class="filter-button" aria-pressed="false" data-filter="web">Web</button>
+					<button class="filter-button" aria-pressed="false" data-filter="data">Data</button>
+					<button class="filter-button" aria-pressed="false" data-filter="android">Android</button>
+					<button class="filter-button" aria-pressed="false" data-filter="csharp">C#</button>
+				</div>
+
+			<div class=" row text-center">
+        <div class="each-project java web col-lg-4 col-md-6 col-sm-12">
+          <a href="indexly.html">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/indexly.png" width="760" height="574" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Indexly Search Engine</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">I built the Java API and web interface for our team’s distributed search engine and deployed it on AWS EC2. Watch the 44-second demo to see autocomplete and infinite scrolling.</p>
+        </div>
+
+        <div class="each-project data col-lg-4 col-md-6 col-sm-12">
+          <a href="nba-shots.html">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/nba-field-goals.png" loading="lazy" alt="" style="width:100%;aspect-ratio:1480 / 1118;object-fit:contain;background-color:white">
+              <span class="portfolio-block-title"><strong><u>NBA Shot Analysis</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">How does shooting change as the clock runs down? In our analysis, players made 41.7% of their shots in the final minute of a regulation quarter, compared with about 46% earlier.</p>
+        </div>
+
+        <div class="each-project col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/Palindrome-Maker-with-Dynamic-Programming" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/paliodrome.png" width="1480" height="1118" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Palindrome Maker with Dynamic Programming</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">A dynamic programming algorithm finds the fewest cuts needed to split a word into palindromes.</p>
+        </div>
+
+        <div class="each-project data col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/Power-BI-Kickstarter-Graphs" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/data_viz.png" width="1480" height="1118" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Kickstarter Data Visualization</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">Power BI charts show where campaigns start, which categories attract the most projects, and how often they reach their funding goals.</p>
+        </div>
+
+        <div class="each-project data col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/Visualization-of-Climate-Change-in-S.C./tree/master/567-project01-master" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/re_sc.png" width="1480" height="1118" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Climate Change in South Carolina</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">An interactive visualization compares monthly temperatures, precipitation, snowfall, and snow depth across South Carolina.</p>
+        </div>
+
+        <div class="each-project data col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/Text-Summarization-Project" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/text_result.png" width="1480" height="1118" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Text Summarization</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">This text processing project filters out common words and selects sentences that capture the main ideas of an essay.</p>
+        </div>
+
+        <div class="each-project web data col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/D3-Proposal-Mnaual" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/bar.png" width="1480" height="1118" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>D3 Visualization Guide</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">A hands-on guide to using D3.js to turn raw data into charts for the web.</p>
+        </div>
+
+        <div class="each-project android col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/SocialMediaAppAndroidStudios" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/social.jpg" width="1480" height="1118" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Android Social Media App</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">Users can create a profile, sign in, share photos, and manage their posts and comments.</p>
+        </div>
+
+        <div class="each-project android col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/SCCapstone/iTipper" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/tips.jpg" width="1480" height="1118" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>iTipper for Android</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">An Android app for people who earn tips. Users can log tips during a shift and track their earnings over time.</p>
+        </div>
+
+        <div class="each-project java col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/Java" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/java.jpg" width="985" height="753" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Java Projects</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">A collection of Java programs, coursework, and solutions to programming problems.</p>
+        </div>
+
+        <div class="each-project csharp col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/aajaredc/PokeWalkerSimulator" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/PokeWalkSim.jpg" width="1480" height="1118" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Pokéwalker Simulator</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">A prototype that simulates the Pokéwalker accessory using PKHeX.</p>
+        </div>
+
+        <div class="each-project web col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/Image-Gallery-MERN-Stack-Frontend/tree/main/client" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/MERN.PNG" width="3251" height="1743" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>MERN Image Gallery</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">A React gallery with a Node.js backend and MongoDB storage. Users can upload, edit, and delete images or browse them as a slideshow.</p>
+        </div>
+
+        <div class="each-project csharp web col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/CSharpImageGallery" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/CShapeImage.PNG" width="1759" height="753" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>ASP.NET Image Gallery</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">A C# and ASP.NET application for uploading, viewing, updating, and deleting images on a local server.</p>
+        </div>
+
+        <div class="each-project web col-lg-4 col-md-6 col-sm-12">
+          <a href="https://github.com/42kevinzheng/42kevinstore-frontend" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/EverythingStore.PNG" width="3798" height="1956" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Everything Store</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">A full-stack store built with React, Redux, Express, and MongoDB. Customers can browse images, place orders, and receive a PDF of their selections.</p>
+        </div>
+
+        <div class="each-project java web col-lg-4 col-md-6 col-sm-12">
+          <a href="https://springboot-chinese-kevin.herokuapp.com/" target="_blank" rel="noopener noreferrer">
+            <div class="portfolio-block">
+              <img class="portfolio-block-preview" src="img/springchinese.PNG" width="1480" height="1118" loading="lazy" style="height:auto" alt="">
+              <span class="portfolio-block-title"><strong><u>Spring Boot Chinese</u></strong></span>
+            </div>
+          </a>
+          <p class="portfolio-block-description">A Chinese vocabulary app built with Java, Spring Boot, React, and MariaDB. Each entry pairs a character with pinyin, an English translation, and example sentences.</p>
+        </div>
+			</div> <!-- End Row -->
+		</div> <!-- End Narrow -->
+
+</div>
+<!-- End Portfolio Section -->
+
+<!-- Start Skills_and_Interest Section -->
+<div id="Skills_and_Interest" class="profile-block linen">
+<div class="skills-content">
+	<div class="col-12 text-center">
+		<h2 class="heading">Skills and Interests</h2>
+		<div class="heading-underline"></div>
+	</div>
+
+	<div class="row justify-content-center">
+    <div class="col-md-5 text-center">
+      <h4>Programming Languages</h4>
+      <hr class="clients-hr">
+      <div class="d-flex justify-content-center">
+        <ul class="text-left">
+          <li>Java</li>
+          <li>Python</li>
+          <li>JavaScript and TypeScript</li>
+          <li>SQL</li>
+          <li>SAP ABAP</li>
+          <li>HTML and CSS</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-5 text-center">
+      <h4>Frameworks and Tools</h4>
+      <hr class="clients-hr">
+      <div class="d-flex justify-content-center">
+        <ul class="text-left">
+          <li>Django, Spring Boot, and REST APIs</li>
+          <li>React, Vite, and Three.js</li>
+          <li>Node.js and Express.js</li>
+          <li>PostgreSQL, MariaDB, MongoDB, and Redis</li>
+          <li>AWS EC2 and RDS, Docker, and SAP S/4HANA</li>
+          <li>Git, GitHub Actions, Maven, JUnit, and Jira</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-5 text-center">
+      <h4>Spoken and Written Languages</h4>
+      <hr class="clients-hr">
+      <div class="d-flex justify-content-center">
+        <ul class="text-left">
+          <li>English (native)</li>
+          <li>Mandarin Chinese (intermediate)</li>
+        </ul>
+      </div>
+    </div>
+	</div>
+	</div>
+</div>
+<!-- End Skills_and_Interest Section -->
+
+<!-- Start Education Section -->
+<div id="education" class="profile-block paper career" role="region" aria-labelledby="education-heading">
+  <div class="career-inner">
+    <h2 class="heading" id="education-heading">Education</h2>
+    <div class="heading-underline"></div>
+    <article class="school">
+      <div class="school-mark penn-mark"><img src="img/education/penn-shield.png" width="4000" height="2500" alt="Penn shield"></div>
+      <div class="study">
+        <h3>University of Pennsylvania</h3>
+        <p><abbr title="Master of Science in Engineering">MSE</abbr> in Data Science</p>
+      </div>
+      <div class="graduation">
+        <strong>Expected <time datetime="2027-12" aria-label="December 2027">Dec 2027</time></strong>
+        <p>GPA 3.8/4.0</p>
+      </div>
+    </article>
+    <article class="school">
+      <div class="school-mark"><img src="img/education/usc-centered.png" width="1500" height="733" alt="University of South Carolina logo"></div>
+      <div class="study">
+        <h3>University of South Carolina</h3>
+        <p><abbr title="Bachelor of Science">BS</abbr> in Computer Science</p>
+      </div>
+      <div class="graduation">
+        <strong><time datetime="2020-05">May 2020</time></strong>
+        <p>GPA 3.7/4.0</p>
+      </div>
+    </article>
+  </div>
+</div>
+<!-- End Education Section -->
+
+<!-- Start Course Section -->
+
+<div id="course" class="profile-block linen">
+	<div class="col-12 text-center">
+        <h2 class="heading">Relevant Coursework</h2>
+        <div class="heading-underline"></div>
+    </div>
+
+    <!-- Selected coursework by university -->
+    <div class="row justify-content-center">
+
+    <div class="col-md-5 text-center">
+      <h4>Data Science at Penn</h4>
+      <hr class="clients-hr">
+      <div class="d-flex justify-content-center">
+        <ul class="text-left">
+          <li>Internet and Web Systems (CIS 5550)</li>
+          <li>Database and Information Systems (CIS 5500)</li>
+          <li>Big Data Analytics (CIS 5450)</li>
+          <li>Natural Language Processing (CIS 5300)</li>
+          <li>Probability and Linear Algebra</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-5 text-center">
+      <h4>Computer Science and Math at South Carolina</h4>
+      <hr class="clients-hr">
+      <div class="d-flex justify-content-center">
+        <ul class="text-left">
+          <li>Data Structures and Algorithms</li>
+          <li>Algorithmic Design I and II</li>
+          <li>Operating Systems and Computer Networks</li>
+          <li>Foundations of Computation and Programming Languages</li>
+          <li>Text Processing and Data Visualization</li>
+          <li>Database System Design and Artificial Intelligence</li>
+          <li>Calculus I–III and Discrete Math</li>
+          <li>Statistics for Engineers and Applied Linear Algebra</li>
+        </ul>
+      </div>
+    </div>
+    </div>
+</div>
+<!-- End Course Section -->
+
+<!-- Start Certifications Section -->
+<div id="Certifications" class="profile-block paper">
+    <div class="col-12 text-center">
+      <h2 class="heading">Certifications</h2>
+      <div class="heading-underline"></div>
+    </div>
+
+    <!-- Credentials and training badges -->
+    <div class="row justify-content-center">
+      <div class="col-12 col-sm-6 col-md-3 col-lg-3 text-center">
+        <img src="./img/aws_cloud.png" class="img-fluid cert-img mb-3" alt="AWS Certified Cloud Practitioner">
+      </div>
+      <div class="col-12 col-sm-6 col-md-3 col-lg-3 text-center">
+        <img src="./img/aws_ai.png" class="img-fluid cert-img mb-3" alt="AWS Certified AI Practitioner">
+      </div>
+      <div class="col-12 col-sm-6 col-md-3 col-lg-3 text-center">
+        <img src="./img/aws_dev.png" class="img-fluid cert-img mb-3" alt="AWS Certified Developer – Associate">
+      </div>
+      <div class="col-12 col-sm-6 col-md-3 col-lg-3 text-center">
+        <img src="./img/salesforce_ai.png" class="img-fluid cert-img mb-3" alt="Salesforce Certified AI Associate">
+      </div>
+    </div>
+
+    <!-- Additional credentials and training -->
+    <div class="row justify-content-center">
+		<div class="col-12 col-sm-6 col-md-3 col-lg-3 text-center img-column">
+        <img src="./img/sapai.png" class="img-fluid cert-img mb-3" alt="SAP Certified Associate – SAP Generative AI Developer">
+      </div>
+      <div class="col-12 col-sm-6 col-md-3 col-lg-3 text-center img-column">
+        <img src="./img/aws_tech_ess.png" class="img-fluid cert-img mb-3" alt="AWS Partner Technical Accredited">
+      </div>
+      <div class="col-12 col-sm-6 col-md-3 col-lg-3 text-center img-column">
+        <img src="./img/aws_early_ai.png" class="img-fluid cert-img mb-3" alt="AWS Certified AI Practitioner Early Adopter">
+      </div>
+	  <div class="col-12 col-sm-6 col-md-3 col-lg-3 text-center img-column">
+        <img src="./img/aws_gen_ai_ess.png" class="img-fluid cert-img mb-3" alt="AWS Partner Generative AI Essentials">
+      </div>
+    </div>
+</div>
+
+<!-- End Certifications Section -->
+
+<!-- Start AI News Section -->
+<div id="ai" class="profile-block linen">
+    <div class="text-center">
+        <h2 class="heading">AI News</h2>
+        <div class="heading-underline"></div>
+		        <p>I follow these publications and communities for AI news, research, and new tools.</p>
+        <div class="row justify-content-center">
+            <!-- News Item 1 -->
+            <div class="col-md-3 mb-4">
+                <a href="https://www.techcrunch.com" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                    <img src="./img/TechCrunch.png" alt="TechCrunch" class="img-fluid mb-2" style="max-height: 64px;" />
+                    <p>TechCrunch</p>
+                </a>
+            </div>
+            <!-- News Item 2 -->
+            <div class="col-md-3 mb-4">
+                <a href="https://www.wired.com" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                    <img src="./img/wired.jpg" alt="Wired" class="img-fluid mb-2" style="max-height: 64px;" />
+                    <p>Wired</p>
+                </a>
+            </div>
+            <!-- News Item 3 -->
+            <div class="col-md-3 mb-4">
+                <a href="https://www.theverge.com" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                    <img src="./img/the-verge-logo.png" alt="The Verge" class="img-fluid mb-2" style="max-height: 64px;" />
+                    <p>The Verge</p>
+                </a>
+            </div>
+            <!-- News Item 4 -->
+            <div class="col-md-3 mb-4">
+                <a href="https://www.cnet.com" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                    <img src="./img/CNET-Logo.jpg" alt="CNET" class="img-fluid mb-2" style="max-height: 64px;" />
+                    <p>CNET</p>
+                </a>
+            </div>
+            <!-- News Item 5 (Hugging Face) -->
+            <div class="col-md-3 mb-4">
+                <a href="https://huggingface.co" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                    <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" class="img-fluid mb-2" style="max-height: 64px;" />
+                    <p>Hugging Face</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End AI News Section -->
+
+<!-- Start Contact Section -->
+<div id="contact">
+	<footer>
+		<div class="row justify-content-center">
+			<div class="col-md-5 text-center">
+                <p>Have a question about one of my projects? I’d love to hear from you.</p>
+                <strong>Contact Info</strong>
+                <p><a href="tel:+18435030028">(843) 503-0028</a><br>
+                  <a href="mailto:42kevinzheng@gmail.com">42kevinzheng@gmail.com</a></p>
+                <a class="btn btn-lg btn-outline-light mb-3" href="./img/Zheng_Kevin_ResumeCV.pdf" download="Zheng_Kevin_Resume.pdf">Résumé</a>
+                <br>
+                <a href="https://github.com/42kevinzheng" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/42kevinzheng/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+			</div>
+			<hr class="socket">
+			<span>&copy; <span id="copyright-year">2026</span> Kevin Zheng</span>
+		</div>
+	</footer>
+</div>
+<!-- End Contact Section -->
+
+<script>
+  document.getElementById('copyright-year').textContent = new Date().getFullYear();
+
+  // Respect reduced-motion settings when scrolling from the landing page.
+  document.getElementById('get-started').addEventListener('click', function (event) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    event.preventDefault();
+    document.getElementById('about').scrollIntoView({behavior: 'smooth'});
+  });
+
+  // A fixed, expanded menu would otherwise cover the destination on small screens.
+  document.querySelectorAll('.navbar a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (document.getElementById('navbarResponsive').classList.contains('show')) {
+        document.querySelector('.navbar-toggler').click();
+      }
+    });
+  });
+
+  const filters = document.querySelectorAll('#button-section .filter-button');
+  const projects = document.querySelectorAll('.each-project');
+  function filterSelection(category) {
+    filters.forEach(function (button) {
+      const selected = button.dataset.filter === category;
+      button.classList.toggle('active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    });
+    projects.forEach(function (project) {
+      project.classList.toggle('show', category === 'all' || project.classList.contains(category));
+    });
+  }
+  filters.forEach(function (button) {
+    button.addEventListener('click', function () { filterSelection(button.dataset.filter); });
+  });
+  filterSelection('all');
+</script>
+
+</body>
+</html>

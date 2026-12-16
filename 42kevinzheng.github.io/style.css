@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css?family=Lato:400,700&display=swap');
+
+/* The notebook, paper and textbook in img/Hello.jpg set the site palette. */
+:root {
+  --notebook: #243562;
+  --ink: #333d50;
+  --muted: #53617a;
+  --paper: #fffefa;
+  --linen: #f6f3ee;
+  --divider: #d9d1c7;
+  --book-red: #962c26;
+  --accent: #245ebe;
+  --soft-blue: #e5ecf8;
+  --nav-height: 60px;
+}
+body {
+  overflow-x: hidden;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: 'Lato', sans-serif;
+  font-size: max(1rem, 16px);
+  line-height: 1.6;
+}
+.portfolio-block-preview {
+	max-width: 100%;
+	border-radius: 5px;
+}
+
+/*-----  Navigation -----*/
+
+.navbar {
+  text-transform:uppercase;
+  font-weight:700;
+  font-size:.9rem;
+  letter-spacing:.1rem;
+  background: rgba(30, 44, 80, .96) !important;
+}
+
+
+.navbar-brand img{
+  height:2rem;
+}
+.navbar-nav li {
+  padding-right: .7rem;
+}
+.navbar-dark .navbar-nav .nav-link {
+  color: white;
+  padding-top: .8rem;
+}
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover{
+  color: #fff;
+  box-shadow: inset 0 -3px #a9c8ff;
+}
+
+/* ---Landing Page--- */
+.home-inner {
+  background-image: linear-gradient(rgba(24,28,44,.25),rgba(24,28,44,.25)), url(img/Hello.jpg);
+}
+
+.caption {
+  width: 100%;
+  max-width: 100%;
+  position: absolute;
+  top: 38%;
+  z-index: 1;
+  color: white;
+  text-transform: uppercase;
+}
+
+.caption h1 {
+  font-size: 3.8rem;
+  font-weight: 700;
+  letter-spacing: .3rem;
+  text-shadow: .1rem .1rem .8rem black;
+  padding-bottom: 1rem;
+}
+.caption h3 {
+  font-size: 2rem;
+  text-shadow: .1rem .1rem .5rem black;
+  padding-bottom: 1.6rem;
+}
+.btn-lg {
+  border-width: medium;
+  border-radius: 0;
+  padding: .6rem 1.3rem;
+  font-size: 1.1rem;
+}
+
+/* Shared headings, anchors and spacing on every content section. */
+.profile-block, .section {
+  position: relative;
+  padding: clamp(3rem, 5vw, 4.5rem) 0;
+}
+.profile-block, #contact { scroll-margin-top: var(--nav-height); }
+.paper, .section-light { background-color: var(--paper); }
+.linen { background-color: var(--linen); }
+.profile-block .heading, .section .heading {
+  color: var(--notebook);
+  text-align: center;
+  font: 700 clamp(1.6rem, 2.4vw, 2.15rem)/1.2 'Lato', sans-serif;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  margin: 0;
+  padding-inline: 1rem;
+}
+.heading-underline {
+  width: 60px;
+  height: 4px;
+  margin: 1.1rem auto clamp(1.8rem, 3vw, 2.65rem);
+  border-radius: 2px;
+  background-color: var(--accent);
+}
+.profile-block .col-12.text-center:has(> .heading),
+#portfolio .narrow > .col-12 { padding: 0; }
+.profile-block h4, .section h2 { color: var(--notebook); font-weight: 700; }
+#about p, #ai p, .section p { max-width: 750px; margin: 0 auto 1.25rem; line-height: 1.7; }
+#about .text-primary, .portfolio-block-title { color: var(--accent) !important; }
+#about .col-md-5 { max-width: 46rem; flex-basis: 92%; padding-block: 0; }
+#about ul, #about ul li:last-child { margin-bottom: 0; }
+#about ul { line-height: 1.85; }
+#portfolio .narrow, .skills-content, #course > .row, #Certifications .row, #ai .row {
+  width: min(92%, 77rem);
+  margin-inline: auto !important;
+}
+#portfolio .narrow { padding: 0; margin-block: 0; }
+#button-section { margin-bottom: 1rem; }
+.portfolio-block-title { display: block; margin: .75rem 0 .4rem; }
+.portfolio-block-description { font-size: 1rem; }
+.clients-hr { border-top: 1px solid var(--divider); }
+.profile-block li::marker { color: var(--accent); }
+.profile-block :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+#ai a:hover p { color: var(--accent); text-decoration: underline; }
+#ai .row { align-items: baseline; }
+#contact footer { background: var(--notebook); color: #fff; padding: 2.5rem 0 1rem; }
+footer a { color: white; }
+footer a:hover, footer svg.svg-inline--fa:hover { color: #c9deff; }
+footer svg.svg-inline--fa { font-size: 1.6rem; margin: 1.2rem .5rem 0 0; }
+hr.socket { width: 100%; border-top: 1px solid #68779b; margin-top: 2rem; }
+/*----Media Queries---*/
+@media (max-width: 767px) {
+  .caption h1 {
+    font-size: 2.3rem;
+    letter-spacing: .15rem;
+    padding-bottom: .5rem;
+  }
+  .caption h3{
+    font-size: 1.2rem;
+    padding-bottom: 1.2rem;
+  }
+  .btn-lg{
+    padding: .5rem 1rem;
+    font-size: 1rem;
+  }
+  #about .col-md-5 { flex-basis: 100%; }
+  .profile-block .heading { letter-spacing: .015em; }
+}
+@media (max-width: 1199.98px) {
+  .navbar-dark .navbar-nav .nav-link.active,
+  .navbar-dark .navbar-nav .nav-link:hover {
+    color: #c4d9ff;
+    box-shadow: none;
+  }
+}
+
+.row {
+	flex-direction: row;
+}
+
+#button-section {
+	justify-content: center;
+	align-items: center;
+}
+
+.filter-button {
+	border: none;
+	outline-offset: 3px;
+	padding: 12px 16px;
+	background-color: var(--linen);
+  color: var(--notebook);
+	cursor: pointer;
+	border-radius: 4px;
+	margin: 4px;
+	transition: 0.3s;
+}
+
+.filter-button:hover {
+	background-color: var(--soft-blue);
+}
+
+.filter-button.active {
+	background-color: var(--accent);
+	color: white;
+}
+
+
+.each-project {
+  display: none;
+}
+
+.show {
+	display: block;
+  }
+/*--- Extra Bootstrap Column Padding --*/
+[class*="col-"] {
+  padding: 1rem;
+}
+
+/*--- Bootstrap Mobile Gutter Fix --*/
+.row, .container-fluid {
+margin-left: 0px!important;
+margin-right: 0px!important;
+}
+
+/*--- Fix for Fixed Navbar jumping on scroll --*/
+.fixed-top  {
+ -webkit-backface-visibility: hidden;
+}
+
+/*--- Fixed Landing Page Section --*/
+.landing {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: table;
+  z-index: -1;
+}
+.home-wrap {
+  clip: rect(0, auto, auto, 0);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.home-inner {
+  position: fixed;
+  display: table;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center center;
+  -webkit-transform: translateZ(0);
+          transform: translateZ(0);
+  will-change: transform;
+}
+
+/*--- iOS Fixed Background Image --*/
+.fixed-background {
+  position: relative;
+  width: 100%;
+}
+.fixed-wrap {
+  clip: rect(0, auto, auto, 0);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -999!important;
+}
+.fixed {
+  position: fixed;
+  display: block;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center center;
+  -webkit-transform: translateZ(0);
+          transform: translateZ(0);
+  will-change: transform;
+}
